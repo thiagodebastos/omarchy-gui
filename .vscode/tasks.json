@@ -1,0 +1,40 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build OmarchyGUI",
+            "type": "shell",
+            "command": "cmake --build build --target OmarchyGUI -j 20",
+            "problemMatcher": "$gcc",
+            "presentation": {
+                "reveal": "always",
+                "panel": "dedicated"
+            }
+        },
+        {
+            "label": "Run OmarchyGUI",
+            "type": "shell",
+            "command": "cd build/bin && ./OmarchyGUI",
+            "presentation": {
+                "reveal": "always",
+                "panel": "dedicated"
+            }
+        },
+        {
+            "label": "Build+Run OmarchyGUI",
+            "type": "shell",
+            "command": "cmake --build build --target OmarchyGUI -j 20 && cd build/bin && ./OmarchyGUI",
+            "problemMatcher": "$gcc",
+            "presentation": {
+                "reveal": "always",
+                "panel": "dedicated"
+            }
+        },
+        {
+            "label": "CMake Configure",
+            "type": "shell",
+            "command": "cmake -B build -DCMAKE_BUILD_TYPE=Debug",
+            "problemMatcher": []
+        }
+    ]
+}
